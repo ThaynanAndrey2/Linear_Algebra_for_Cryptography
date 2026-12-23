@@ -12,7 +12,7 @@ $$\lVert x\rVert_1=\sum_i|x_i|,\qquad \lVert x\rVert_\infty=\max_i|x_i|,\qquad \
 
 > **Teorema 6.1 (Cauchy–Schwarz e Hölder).** $|\langle x,y\rangle|\le\lVert x\rVert_2\lVert y\rVert_2$. Mais geralmente, se $1/p+1/q=1$, então $|\langle x,y\rangle|\le\lVert x\rVert_p\lVert y\rVert_q$. Em particular,
 >
-> $$\max_{\lVert\eta\rVert_\infty\le\varepsilon}\langle w,\eta\rangle=\varepsilon\lVert w\rVert_1,\qquad\text{atingido em }\eta=\varepsilon\,\mathrm{sign}(w).$$
+> $$\max_{\lVert\eta\rVert_\infty\le\varepsilon}\langle w,\eta\rangle=\varepsilon\lVert w\rVert_1,\qquad\text{atingido em }\eta=\varepsilon\ \mathrm{sign}(w).$$
 
 Essa igualdade é **toda a matemática por trás do ataque FGSM** do [Capítulo 12](12-ataques-adversariais.md).
 

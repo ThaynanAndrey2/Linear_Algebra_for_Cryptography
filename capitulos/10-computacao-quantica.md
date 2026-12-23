@@ -32,7 +32,7 @@ $H^{\otimes n}$ é a matriz de Walsh–Hadamard do [Capítulo 4](04-algebra-line
 
 *Prova.* A amplitude em $y$ é
 
-$$\frac{1}{\sqrt{NM}}\sum_{k=0}^{M-1}\omega^{(x_0+kr)y}=\frac{\omega^{x_0y}}{\sqrt{NM}}\sum_{k=0}^{M-1}\big(e^{2\pi i\,ry/N}\big)^k.$$
+$$\frac{1}{\sqrt{NM}}\sum_{k=0}^{M-1}\omega^{(x_0+kr)y}=\frac{\omega^{x_0y}}{\sqrt{NM}}\sum_{k=0}^{M-1}\big(e^{2\pi i\ ry/N}\big)^k.$$
 
 A soma geométrica vale $M$ se $ry/N\in\mathbb{Z}$, isto é, se $y$ é múltiplo de $N/r$, e 0 caso contrário. A probabilidade de cada um dos $r$ múltiplos é $M^2/(NM)=1/r$. $\square$
 

@@ -16,7 +16,7 @@ As respostas marcadas com ✅ são conferidas automaticamente em [`tests/test_co
 1. A composição de afins é afim. Há $64\cdot64+64=4160$ incógnitas binárias e cada par dá 64 equações: 65 pares bastam se as diferenças $x_i-x_0$ forem independentes.
 2. $\det=5$; como $\gcd(5,26)=\gcd(5,27)=1$, é invertível nos dois casos.
 3. Por exemplo, $`\begin{pmatrix}2&1\\1&1\end{pmatrix}^{-1}=\begin{pmatrix}1&-1\\-1&2\end{pmatrix}`$.
-4. $\dim\mathrm{Nuc}\,A=n-\mathrm{posto}\,A\ge n-m>0$.
+4. $\dim\mathrm{Nuc}\ A=n-\mathrm{posto}\ A\ge n-m>0$.
 
 ## Capítulo 3
 
@@ -41,7 +41,7 @@ As respostas marcadas com ✅ são conferidas automaticamente em [`tests/test_co
 
 ## Capítulo 6
 
-1. $b_2^{\ast}=(-0{,}4;\ 1{,}2)$; $\lVert b_1^{\ast}\rVert\,\lVert b_2^{\ast}\rVert=\sqrt{10}\sqrt{1{,}6}=4=|\det B|$. ✅
+1. $b_2^{\ast}=(-0{,}4;\ 1{,}2)$; $\lVert b_1^{\ast}\rVert\ \lVert b_2^{\ast}\rVert=\sqrt{10}\sqrt{1{,}6}=4=|\det B|$. ✅
 2. $P^2=A(A^\top A)^{-1}(A^\top A)(A^\top A)^{-1}A^\top=P$; $(I-P)^2=I-P$ e $A^\top(I-P)=0$.
 3. $\eta=\varepsilon w/\lVert w\rVert_2$. Para $w=(1,\dots,1)$: $\varepsilon\sqrt d$ contra $\varepsilon d$.
 
@@ -63,7 +63,7 @@ As respostas marcadas com ✅ são conferidas automaticamente em [`tests/test_co
 
 1. Autovalores $\varphi,\psi=\frac{1\pm\sqrt5}{2}$; $F_k=(\varphi^k-\psi^k)/\sqrt5$. ✅
 2. $Q^\top Q=I$, cujos autovalores são todos 1.
-3. $\lVert v\rVert=\lVert Uv\rVert=|\lambda|\,\lVert v\rVert$.
+3. $\lVert v\rVert=\lVert Uv\rVert=|\lambda|\ \lVert v\rVert$.
 4. $\kappa\approx1{,}3$ para a base boa e $\approx1877$ para a ruim (bases $V$ e $W$ do **Código 7**). Para comparação, a base "feia" do Código 8 tem $\kappa\approx2\cdot10^7$. ✅
 
 ## Capítulo 10

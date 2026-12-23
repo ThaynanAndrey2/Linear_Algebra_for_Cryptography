@@ -40,7 +40,7 @@ python -m codigos.codigo_03_lfsr
 
 ### A S-box: inverso em $\mathrm{GF}(2^8)$ seguido de uma transformação afim
 
-A S-box do AES é $S(x)=A\,x^{-1}+c$, onde $x^{-1}$ é o inverso em $\mathrm{GF}(2^8)$ (com $0^{-1}:=0$) visto como vetor de $\mathbb{F}_2^8$, $c$ é o byte `63` e $A$ é a matriz circulante cuja linha $i$ tem 1s nas colunas $i,i+4,i+5,i+6,i+7\pmod 8$. **Toda a não linearidade vem da inversão**; a matriz $A$ existe para destruir a estrutura algébrica simples de $x\mapsto x^{-1}$ (que tem pontos fixos 0 e 1, por exemplo).
+A S-box do AES é $S(x)=A\ x^{-1}+c$, onde $x^{-1}$ é o inverso em $\mathrm{GF}(2^8)$ (com $0^{-1}:=0$) visto como vetor de $\mathbb{F}_2^8$, $c$ é o byte `63` e $A$ é a matriz circulante cuja linha $i$ tem 1s nas colunas $i,i+4,i+5,i+6,i+7\pmod 8$. **Toda a não linearidade vem da inversão**; a matriz $A$ existe para destruir a estrutura algébrica simples de $x\mapsto x^{-1}$ (que tem pontos fixos 0 e 1, por exemplo).
 
 ### MixColumns: uma matriz sobre $\mathrm{GF}(2^8)$
 

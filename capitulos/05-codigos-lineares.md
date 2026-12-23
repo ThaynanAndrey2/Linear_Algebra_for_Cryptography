@@ -4,7 +4,7 @@
 
 ## 5.1 Códigos como subespaços
 
-> **Definição 5.1 (Código linear).** Um código linear $[n,k,d]$ sobre $\mathbb{F}_q$ é um subespaço $\mathcal{C}\subseteq\mathbb{F}_q^n$ de dimensão $k$ cuja distância mínima é $d=\min\lbrace\mathrm{wt}(c): c\in\mathcal{C},\ c\neq0\rbrace$. Uma *matriz geradora* $G\in\mathbb{F}_q^{k\times n}$ tem como linhas uma base de $\mathcal{C}$; uma *matriz de verificação de paridade* $H\in\mathbb{F}_q^{(n-k)\times n}$ satisfaz $\mathcal{C}=\mathrm{Nuc}\,H$.
+> **Definição 5.1 (Código linear).** Um código linear $[n,k,d]$ sobre $\mathbb{F}_q$ é um subespaço $\mathcal{C}\subseteq\mathbb{F}_q^n$ de dimensão $k$ cuja distância mínima é $d=\min\lbrace\mathrm{wt}(c): c\in\mathcal{C},\ c\neq0\rbrace$. Uma *matriz geradora* $G\in\mathbb{F}_q^{k\times n}$ tem como linhas uma base de $\mathcal{C}$; uma *matriz de verificação de paridade* $H\in\mathbb{F}_q^{(n-k)\times n}$ satisfaz $\mathcal{C}=\mathrm{Nuc}\ H$.
 
 A mensagem $m\in\mathbb{F}_q^k$ é codificada como $c=mG$ (vetores-linha, como é costume em teoria de códigos), e $GH^\top=0$. Se $G=[I_k\mid P]$, então $H=[-P^\top\mid I_{n-k}]$. A distância mínima é a menor distância entre palavras distintas, porque $d(c,c')=\mathrm{wt}(c-c')$ e $c-c'\in\mathcal{C}$. **Um código com distância $d$ corrige até $t=\lfloor(d-1)/2\rfloor$ erros.**
 
@@ -36,7 +36,7 @@ A segunda linha é o Exercício 5.2: com dois erros, a síndrome aponta uma terc
 
 > **Teorema 5.2 (Singleton).** Todo código $[n,k,d]$ satisfaz $d\le n-k+1$. Códigos que atingem a igualdade são chamados **MDS** (*maximum distance separable*).
 
-*Prova.* Apague as primeiras $d-1$ coordenadas de todas as palavras. Palavras distintas continuam distintas (diferiam em pelo menos $d$ posições), então $q^k\le q^{\,n-d+1}$. $\square$
+*Prova.* Apague as primeiras $d-1$ coordenadas de todas as palavras. Palavras distintas continuam distintas (diferiam em pelo menos $d$ posições), então $q^k\le q^{\ n-d+1}$. $\square$
 
 > 🔐 **Na criptografia 5.3 — a MixColumns é um código MDS.** O código gerado por $[I_4\mid M^\top]$, com $M$ a matriz da MixColumns, tem palavras $(x,Mx)$ de comprimento 8 e dimensão 4. Seu peso mínimo é exatamente o número de ramificação $\mathcal{B}(M)$. Como $\mathcal{B}(M)=5=8-4+1$, o código é MDS. **Projetar camadas de difusão é, literalmente, procurar códigos MDS com matrizes baratas de multiplicar.**
 

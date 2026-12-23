@@ -6,11 +6,11 @@
 
 Considere um classificador linear $f(x)=w^\top x+b$ e uma perturbação $\eta$. A mudança na pontuação é exatamente $w^\top\eta$. Se o atacante pode mudar cada atributo em no máximo $\varepsilon$ ($\lVert\eta\rVert_\infty\le\varepsilon$), a dualidade de Hölder ([Capítulo 6](06-produto-interno-e-projecoes.md)) dá o melhor ataque e seu efeito:
 
-$$\eta^\star=\varepsilon\,\mathrm{sign}(w),\qquad \max_{\lVert\eta\rVert_\infty\le\varepsilon}w^\top\eta=\varepsilon\lVert w\rVert_1.$$
+$$\eta^\star=\varepsilon\ \mathrm{sign}(w),\qquad \max_{\lVert\eta\rVert_\infty\le\varepsilon}w^\top\eta=\varepsilon\lVert w\rVert_1.$$
 
-**O ponto crucial é a dimensão.** Se os pesos têm magnitude média $\bar w$, então $\lVert w\rVert_1\approx d\,\bar w$ cresce linearmente com o número de atributos $d$, enquanto a perturbação de cada atributo continua $\varepsilon$. Em alta dimensão, muitas mudanças imperceptíveis somam um efeito grande. Goodfellow, Shlens e Szegedy (2015) usaram esse argumento para explicar por que redes neurais, que se comportam de modo localmente quase linear, são vulneráveis, e propuseram o **Fast Gradient Sign Method**:
+**O ponto crucial é a dimensão.** Se os pesos têm magnitude média $\bar w$, então $\lVert w\rVert_1\approx d\ \bar w$ cresce linearmente com o número de atributos $d$, enquanto a perturbação de cada atributo continua $\varepsilon$. Em alta dimensão, muitas mudanças imperceptíveis somam um efeito grande. Goodfellow, Shlens e Szegedy (2015) usaram esse argumento para explicar por que redes neurais, que se comportam de modo localmente quase linear, são vulneráveis, e propuseram o **Fast Gradient Sign Method**:
 
-$$x_{\text{adv}}=x+\varepsilon\,\mathrm{sign}\big(\nabla_x\mathcal{J}(x,y)\big),$$
+$$x_{\text{adv}}=x+\varepsilon\ \mathrm{sign}\big(\nabla_x\mathcal{J}(x,y)\big),$$
 
 que é exatamente a fórmula acima aplicada à aproximação linear da perda.
 
@@ -46,7 +46,7 @@ Em imagens, qualquer $\eta$ pequeno é um ataque válido. Em segurança, não: u
 
 O mapa de saliência $\nabla_xf(x)$ indica quais atributos mais mudariam a saída. Os **gradientes integrados** acumulam o gradiente ao longo do caminho reto de uma referência $x'$ até $x$:
 
-$$\mathrm{IG}_i(x)=(x_i-x_i')\int_0^1\frac{\partial f}{\partial x_i}\big(x'+\alpha(x-x')\big)\,d\alpha,\qquad \sum_i\mathrm{IG}_i=f(x)-f(x').$$
+$$\mathrm{IG}_i(x)=(x_i-x_i')\int_0^1\frac{\partial f}{\partial x_i}\big(x'+\alpha(x-x')\big)\ d\alpha,\qquad \sum_i\mathrm{IG}_i=f(x)-f(x').$$
 
 A soma à direita (**completude**) decorre do teorema fundamental do cálculo. Para um modelo linear, $\mathrm{IG}_i=w_i(x_i-x_i')$ exatamente: a atribuição é o termo $i$ do produto interno. Para o autoencoder, a contribuição de cada atributo ao erro de reconstrução é a decomposição coordenada a coordenada de $\lVert x-\hat x\rVert^2$. Em ambos os casos, **a explicação descreve a geometria do modelo, não a intenção de quem gerou o evento.** A função `gradientes_integrados` do Código 13 confere a completude no Exercício 12.3.
 

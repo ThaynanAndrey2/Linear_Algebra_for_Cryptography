@@ -8,7 +8,7 @@ Resolver $Ax=b$ é a operação mais importante da álgebra linear computacional
 
 A eliminação gaussiana aplica três operações elementares às linhas de $[A\mid b]$: trocar duas linhas, multiplicar uma linha por um escalar invertível e somar a uma linha um múltiplo de outra. Nenhuma altera o conjunto de soluções. O objetivo é a **forma escalonada reduzida**: cada linha não nula começa com um pivô 1, os pivôs andam para a direita e cada coluna de pivô tem zeros fora do pivô.
 
-> **Teorema 3.1 (Custo e estrutura das soluções).** A eliminação numa matriz $n\times n$ usa $O(n^3)$ operações. Se $Ax=b$ sobre $\mathbb{F}_q$ tem solução, o conjunto de soluções é $x_0+\mathrm{Nuc}\,A$, com exatamente $q^{\,n-\mathrm{posto}\,A}$ elementos.
+> **Teorema 3.1 (Custo e estrutura das soluções).** A eliminação numa matriz $n\times n$ usa $O(n^3)$ operações. Se $Ax=b$ sobre $\mathbb{F}_q$ tem solução, o conjunto de soluções é $x_0+\mathrm{Nuc}\ A$, com exatamente $q^{\ n-\mathrm{posto}\ A}$ elementos.
 
 Sobre $\mathbb{F}_p$ o algoritmo é idêntico ao dos reais, trocando a divisão pelo **inverso modular**. Sobre $\mathbb{F}_2$ é ainda mais simples: o único pivô possível é 1 e "somar um múltiplo" é fazer XOR de linhas, o que permite empacotar 64 entradas numa palavra de máquina. É assim que ataques algébricos lidam com sistemas de milhões de variáveis.
 

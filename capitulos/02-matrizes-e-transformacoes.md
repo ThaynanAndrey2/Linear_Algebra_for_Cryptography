@@ -24,15 +24,15 @@ Uma rede neural de várias camadas **sem** não linearidades seria um único pro
 
 ## 2.3 Núcleo, imagem e posto
 
-> **Definição 2.2.** Para $A\in K^{m\times n}$: o *núcleo* é $\mathrm{Nuc}\,A=\lbrace x: Ax=0\rbrace$; a *imagem* é $\mathrm{Im}\,A=\mathrm{span}(\text{colunas})$; o *posto* é $\dim\mathrm{Im}\,A$.
+> **Definição 2.2.** Para $A\in K^{m\times n}$: o *núcleo* é $\mathrm{Nuc}\ A=\lbrace x: Ax=0\rbrace$; a *imagem* é $\mathrm{Im}\ A=\mathrm{span}(\text{colunas})$; o *posto* é $\dim\mathrm{Im}\ A$.
 >
-> **Teorema 2.3 (Posto-nulidade).** $\dim\mathrm{Nuc}\,A+\mathrm{posto}\,A=n$.
+> **Teorema 2.3 (Posto-nulidade).** $\dim\mathrm{Nuc}\ A+\mathrm{posto}\ A=n$.
 
-> 🔐 **Na criptografia 2.4 — quantas chaves são equivalentes?** Se uma parte linear do sistema calcula $y=Ak$ a partir da chave $k\in\mathbb{F}_2^n$, chaves que diferem por um vetor do núcleo produzem a mesma saída. Há exatamente $2^{\dim\mathrm{Nuc}\,A}=2^{\,n-\mathrm{posto}\,A}$ chaves por classe. **Posto baixo é redução direta do espaço de chaves efetivo.**
+> 🔐 **Na criptografia 2.4 — quantas chaves são equivalentes?** Se uma parte linear do sistema calcula $y=Ak$ a partir da chave $k\in\mathbb{F}_2^n$, chaves que diferem por um vetor do núcleo produzem a mesma saída. Há exatamente $2^{\dim\mathrm{Nuc}\ A}=2^{\ n-\mathrm{posto}\ A}$ chaves por classe. **Posto baixo é redução direta do espaço de chaves efetivo.**
 
 ## 2.4 Inversa e determinante
 
-Sobre um corpo, são equivalentes: $A$ invertível; $\mathrm{posto}\,A=n$; $\mathrm{Nuc}\,A=\lbrace0\rbrace$; $\det A\ne0$. Sobre $\mathbb{R}$, $|\det A|$ é o fator pelo qual $A$ multiplica áreas e volumes. Vale $\det(AB)=\det A\det B$ e, para $2\times2$,
+Sobre um corpo, são equivalentes: $A$ invertível; $\mathrm{posto}\ A=n$; $\mathrm{Nuc}\ A=\lbrace0\rbrace$; $\det A\ne0$. Sobre $\mathbb{R}$, $|\det A|$ é o fator pelo qual $A$ multiplica áreas e volumes. Vale $\det(AB)=\det A\det B$ e, para $2\times2$,
 
 ```math
 \begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}.
@@ -44,7 +44,7 @@ Sobre um corpo, são equivalentes: $A$ invertível; $\mathrm{posto}\,A=n$; $\mat
 > 1. sobre $\mathbb{Z}_n$: $A$ é invertível $\iff \gcd(\det A,n)=1$;
 > 2. sobre $\mathbb{Z}$: $A$ tem inversa inteira $\iff \det A=\pm1$ (matrizes **unimodulares**, o grupo $GL_n(\mathbb{Z})$).
 
-*Prova.* A adjunta $\mathrm{adj}\,A$ tem entradas em $R$ e $A\,\mathrm{adj}\,A=(\det A)I$. Se $\det A$ é unidade, $A^{-1}=(\det A)^{-1}\mathrm{adj}\,A$. Reciprocamente, $\det A\det A^{-1}=1$. $\square$
+*Prova.* A adjunta $\mathrm{adj}\ A$ tem entradas em $R$ e $A\ \mathrm{adj}\ A=(\det A)I$. Se $\det A$ é unidade, $A^{-1}=(\det A)^{-1}\mathrm{adj}\ A$. Reciprocamente, $\det A\det A^{-1}=1$. $\square$
 
 O item 1 decide quais chaves da cifra de Hill são válidas. O item 2 é o coração da teoria de reticulados: **duas bases geram o mesmo reticulado exatamente quando diferem por uma matriz unimodular** ([Capítulo 7](07-reticulados.md)).
 

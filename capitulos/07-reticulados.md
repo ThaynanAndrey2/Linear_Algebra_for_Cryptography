@@ -36,9 +36,9 @@ próxima de 1 para bases boas e de 0 para bases ruins.
 >
 > As versões aproximadas, $\mathrm{SVP}_\gamma$ e $\mathrm{CVP}_\gamma$, aceitam respostas até $\gamma$ vezes piores.
 
-> **Teorema 7.4 (Minkowski e heurística gaussiana).** $\lambda_1(\mathcal{L})\le\sqrt{n}\,(\det\mathcal{L})^{1/n}$. Para um reticulado "aleatório", espera-se
+> **Teorema 7.4 (Minkowski e heurística gaussiana).** $\lambda_1(\mathcal{L})\le\sqrt{n}\ (\det\mathcal{L})^{1/n}$. Para um reticulado "aleatório", espera-se
 >
-> $$\lambda_1(\mathcal{L})\approx\sqrt{\frac{n}{2\pi e}}\,(\det\mathcal{L})^{1/n}.$$
+> $$\lambda_1(\mathcal{L})\approx\sqrt{\frac{n}{2\pi e}}\ (\det\mathcal{L})^{1/n}.$$
 
 Ataques a esquemas de reticulados frequentemente funcionam porque o segredo é um vetor **muito mais curto** do que essa previsão; quanto maior a diferença, mais fácil o ataque.
 

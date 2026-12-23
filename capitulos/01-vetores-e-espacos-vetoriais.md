@@ -38,7 +38,7 @@ A contagem $|V|=q^n$ é a primeira grande diferença em relação aos reais: esp
 
 > **Teorema 1.7 (Vetores aleatórios quase sempre são independentes).** Sorteando $k\le n$ vetores uniformes em $\mathbb{F}_q^n$, a probabilidade de serem independentes é
 >
-> $$P_{n,k}=\prod_{i=0}^{k-1}\left(1-q^{\,i-n}\right).$$
+> $$P_{n,k}=\prod_{i=0}^{k-1}\left(1-q^{\ i-n}\right).$$
 >
 > Uma matriz quadrada aleatória $n\times n$ sobre $\mathbb{F}_2$ é invertível com probabilidade $\prod_{i=1}^{n}(1-2^{-i})\to 0{,}2888\ldots$
 
@@ -56,7 +56,7 @@ A distância de Hamming é uma métrica e conta quantos bits um canal ruidoso, o
 
 Sobre qualquer corpo, $a\cdot x=\sum_i a_ix_i$. Sobre $\mathbb{F}_2$ isso tem uma leitura muito concreta:
 
-$$a\cdot x=\bigoplus_{i\,:\,a_i=1}x_i=\text{paridade dos bits de }x\text{ selecionados pela máscara }a.$$
+$$a\cdot x=\bigoplus_{i\ :\ a_i=1}x_i=\text{paridade dos bits de }x\text{ selecionados pela máscara }a.$$
 
 A criptoanálise linear ([Capítulo 4](04-algebra-linear-na-criptografia-simetrica.md)) procura máscaras $a,b$ tais que $a\cdot x$ e $b\cdot S(x)$ coincidam com probabilidade longe de $1/2$.
 
